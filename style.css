@@ -292,7 +292,7 @@ section { position: relative; padding-block: var(--space-section); }
   overflow: hidden;
 }
 .hero-media { position: absolute; inset: 0; z-index: 0; }
-.hero-media img { width: 100%; height: 100%; object-fit: cover; transform: scale(1.08); will-change: transform; }
+.hero-media img { width: 100%; height: 100%; object-fit: cover; transform: scale(1.08); will-change: transform; object-position: right center; }
 .hero-media::after {
   content: ""; position: absolute; inset: 0;
   background:
